@@ -1,6 +1,6 @@
 # React Native Weather App
 
-## Tech Used
+## Technologies
 
 React Native, Expo, Styled-Components, Javascript.
 
