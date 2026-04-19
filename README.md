@@ -21,7 +21,7 @@ Weather is sometimes difficult to predict. This accurate weather app allows to f
 - Humidity
 - Weather Radar & Rain maps
 
-This Weather App, doesn't limits the users from exploring the world while sitting at home on your comfortable chair.
+This weather app lets users explore forecasts for other locations.
 
 It gives user freedom to choose the location on the basics of poster codes (Zip-codes), and by City.
 
