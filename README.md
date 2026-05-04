@@ -2,7 +2,7 @@
 
 ## Technologies
 
-React Native, Expo, Styled-Components, JavaScript.
+React Native, Expo, styled-components, JavaScript.
 
 ## APIs Used
 Openweathermap API
