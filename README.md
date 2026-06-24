@@ -4,7 +4,7 @@
 
 React Native, Expo, styled-components, JavaScript.
 
-## APIs Used
+## APIs
 Openweathermap API
 
 GCODING API
