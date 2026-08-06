@@ -23,6 +23,6 @@ Weather is sometimes difficult to predict. This accurate weather app allows to f
 
 This weather app lets users explore forecasts for other locations.
 
-It gives user freedom to choose the location on the basics of poster codes (Zip-codes), and by City.
+Choose a location by postal code or city.
 
 Just enter the name of your/any city aroung the globe to get the exact weather condition of that particular location along with forcasting.
