@@ -25,4 +25,4 @@ This weather app lets users explore forecasts for other locations.
 
 Choose a location by postal code or city.
 
-Just enter the name of your/any city aroung the globe to get the exact weather condition of that particular location along with forcasting.
+Enter a city name to view its weather conditions and forecast.
