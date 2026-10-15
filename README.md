@@ -26,3 +26,7 @@ This weather app lets users explore forecasts for other locations.
 Choose a location by postal code or city.
 
 Enter a city name to view its weather conditions and forecast.
+
+## Development scripts
+
+The scripts in [package.json](package.json) include `npm start`, which invokes `expo start`.
