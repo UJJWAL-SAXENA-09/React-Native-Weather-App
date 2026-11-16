@@ -30,3 +30,5 @@ Enter a city name to view its weather conditions and forecast.
 ## Development scripts
 
 The scripts in [package.json](package.json) include `npm start`, which invokes `expo start`.
+
+Platform scripts are `npm run android`, `npm run ios`, and `npm run web`. Each passes the corresponding platform flag to Expo.
